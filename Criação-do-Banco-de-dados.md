@@ -10,10 +10,10 @@ Em seguida, digite os seguintes comandos, pressionando a tecla "Enter" ao final 
     flush privileges;
     exit;
 
-    Após isso, repita o passo 1 e informe o seguintes comandos:
+Após isso, repita o passo 1 e informe o seguintes comandos:
 
     mysql -u livro -p
-    Aqui, informe a senha definida no passo 2, que foi colocada após a sentença "identified by".
+Aqui, informe a senha definida no passo 2, que foi colocada após a sentença "identified by".
 
 Depois, informe o comando "show databases;" e verifique se de fato o Banco de Dados criado aparece na lista exibida. No exemplo, o banco criado é o "livro".
 
