@@ -1,8 +1,4 @@
-Guia Passo a Passo
-
-Com o Sistema de Gerenciamento de Banco de Dados devidamente instalado, siga os passos a seguir para realizar a criação do Banco de Dados.
-
-Caso não tenha feito a instalação de seu SGBD, confira nosso tutorial.
+# Segue o Tutorial para criação do banco de dados.
 
 No menu "Iniciar", digite "CMD". Após isso, clique com o botão direito do mouse em "Prompt de Comando", selecione "Executar como Administrador" e confirme.
 
